@@ -1,7 +1,8 @@
-Popis aplikace
+# TaskShin
+## Popis aplikace
 
 Tento projekt je webová aplikace pro správu projektů, která umožňuje uživatelům vytvářet a spravovat seznamy úkolů, projekty a soubory, zobrazovat statistické informace pomocí grafů. Uživatelé se mohou přihlásit pomocí svého vlastního účtu a přidávat komentáře k projektům. Aplikace je napsána v HTML a PHP s pomocí Laravelu.
-Obrazovky
+## Obrazovky
 
 Úvodní stránka: Na této stránce by uživatelé viděli krátký popis aplikace a mohli by si přečíst informace o jejím účelu. Mohlo by zde být také tlačítko, které by uživatele přesměrovalo na stránku pro přihlášení nebo registraci.
 image
@@ -26,23 +27,23 @@ image
 
 Projekt: Tato stránka by poskytovala detailní informace o konkrétním projektu, včetně seznamu úkolů, plánovacího kalendáře a grafů postupu projektu. Zde by uživatelé mohli také přidávat a spravovat úkoly
 image
-Architektura
+## Architektura
 
-• webový server (Apache)
-• back-end (Laravel, PHP 8+)
-• databáze (MySQL)
-• návrhový vzor (MVC)
-• front-end (Boostrap, JavaScript, Vue.js, Chart.js)
-Databáze
+* webový server (Apache)
+* back-end (Laravel, PHP 8+)
+* databáze (MySQL)
+* návrhový vzor (MVC)
+* front-end (Boostrap, JavaScript, Vue.js, Chart.js)
+## Databáze
 
-Logické schéma
+### Logické schéma
 image
 
-Fyzické schéma
+### Fyzické schéma
 image
-Procesní diagram
+### Procesní diagram
 
 image
-Sekvenční diagram
+### Sekvenční diagram
 
 image
